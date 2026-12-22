@@ -1,32 +1,38 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>ShopEase Navbar</title>
-    <link rel="stylesheet" href="style10.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopEase - Responsive Navbar</title>
+  <link rel="stylesheet" href="style10.css">
 </head>
 <body>
-
-<nav class="navbar">
+ 
+  <nav class="navbar">
     <div class="logo">ShopEase</div>
-
-    <ul class="menu">
-        <li><a href="#">Home</a></li>
-        <li><a href="#">Products</a></li>
-        <li><a href="#">Categories</a></li>
-        <li><a href="#">Deals</a></li>
-        <li><a href="#">Contact</a></li>
+ 
+    <input type="checkbox" id="menu-toggle">
+    <label for="menu-toggle" class="hamburger" aria-label="Open or close menu">&#9776;</label>
+ 
+    <ul class="nav-links">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Products</a></li>
+      <li><a href="#">Categories</a></li>
+      <li><a href="#">Deals</a></li>
+      <li><a href="#">Contact</a></li>
     </ul>
-
-    <div class="buttons">
-        <a href="#">Cart 🛒</a>
-        <a href="#">Login</a>
+ 
+    <div class="nav-actions">
+      <a href="#">Cart &#128722;</a>
+      <a href="#">Login</a>
     </div>
-</nav>
-
-<section class="content">
-    <h2>Welcome to ShopEase!</h2>
+  </nav>
+ 
+  <main class="content">
+    <span class="offer">Deals of the day</span>
+    <h1>Welcome to ShopEase!</h1>
     <p>Your one-stop destination for all shopping needs.</p>
-</section>
-
+  </main>
+ 
 </body>
 </html>
